@@ -1,0 +1,12 @@
+# Copy this to .env and fill in your values
+# cp .env.example .env
+
+# Anthropic API key (required)
+ANTHROPIC_API_KEY=your_key_here
+
+# PostgreSQL connection (defaults shown — change if your setup differs)
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=analyst_demo
+DB_USER=postgres
+DB_PASSWORD=your_postgres_password
